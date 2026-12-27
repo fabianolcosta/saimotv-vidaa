@@ -1,6 +1,7 @@
 // Ao trocar qualquer arquivo do app, mude VERSAO para a TV baixar de novo.
-var VERSAO = "saimo-vidaa-4936b805a2";
+var VERSAO = "saimo-vidaa-1acb277021";
 var ARQUIVOS = [
+ "dpad.js",
  "favicon.png",
  "fonts/Roboto-Medium.ttf",
  "fonts/Roboto-Regular.ttf",
