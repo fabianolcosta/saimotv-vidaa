@@ -1,0 +1,19 @@
+SAIMO TV 3.14.0 - PORTA WEB EXPERIMENTAL PARA VIDAA
+
+O VIDAA usa aplicativos web hospedados por URL, não WGT nem APK.
+Este ZIP contém uma versão adaptada da cópia enviada pelo usuário. Não é uma versão oficial nem uma instalação autônoma.
+
+1. Para testar sem hospedar: abra https://saimo-tv.com.br/ pelo navegador da TV.
+2. Para testar esta edição: extraia o ZIP em uma hospedagem web estática HTTPS que você controla. Aponte para index.html. Não publique se não tiver autorização para distribuir os arquivos.
+3. Na TV, se disponível, acesse hisense://debug no navegador. Preencha App Name: Saimo TV; App URL: endereço HTTPS onde index.html foi hospedado; Resolution: 1080. Thumbnail opcional: URL do icon.png hospedado. Instale e abra pela lista de apps.
+4. Se a opção não existir, o modelo/firmware pode exigir o VIDAA DevKit. Consulte o fabricante. Não use DNS forjado ou alterações de firmware.
+
+Alterações: retirada da biblioteca Samsung $WEBAPIS, identificação VIDAA, saída pela tecla Voltar e mapeamento do Play/Pause 463. Mantido o player Web existente (HTML5/MSE/HLS), sem simular AVPlay. Aviso de atualização não indica WGT da Samsung ou pacote LG.
+Validação estática: integridade ZIP, arquivos de entrada e sintaxe ECMAScript. Reprodução, navegação, autenticação, codecs, CORS e acesso ao servidor não foram validados numa TV Hisense.
+
+Documentação: https://www.vidaa.com/wp-content/uploads/2020/12/WebApp_Development_Guide_for_VIDAA.pdf
+
+
+VERSAO COM CACHE LOCAL
+Depois da primeira abertura, sw.js guarda os arquivos do app na TV (se o navegador dela aceitar service worker).
+Exige hospedagem HTTPS. Listas, login e videos continuam precisando de internet.
